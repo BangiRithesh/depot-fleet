@@ -1,0 +1,9 @@
+.cache/
+__pycache__/
+*.pyc
+build/
+install/
+log/
+.pytest_cache/
+depot-source.zip
+test.txt

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="system-ui,sans-serif">
+<title>First three deliveries in Gazebo, sampled at one second intervals</title>
+<rect width="960" height="520" fill="#101a29" rx="14"/>
+<defs><pattern id="grid" x="60" y="44" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 14H28 M0 0V28" stroke="#23384c" fill="none"/></pattern></defs>
+<rect x="65.6" y="52.4" width="828.8" height="403.2" fill="url(#grid)" stroke="#647e92" rx="4"/>
+<text x="64" y="30" fill="#e1eff8" font-size="16" text-anchor="start">LOADED ROUTES   /   SEED 617</text>
+<text x="895" y="30" fill="#a0bbd1" font-size="14" text-anchor="end">Dashed amber areas show moving cart corridors</text>
+<path d="M66 254H894M480 52V456" stroke="#42637e" stroke-dasharray="5 6"/>
+<text x="144.0" y="481" fill="#bad1e3" font-size="15" text-anchor="middle">-12</text>
+<text x="256.0" y="481" fill="#bad1e3" font-size="15" text-anchor="middle">-8</text>
+<text x="368.0" y="481" fill="#bad1e3" font-size="15" text-anchor="middle">-4</text>
+<text x="480.0" y="481" fill="#bad1e3" font-size="15" text-anchor="middle">0</text>
+<text x="592.0" y="481" fill="#bad1e3" font-size="15" text-anchor="middle">4</text>
+<text x="704.0" y="481" fill="#bad1e3" font-size="15" text-anchor="middle">8</text>
+<text x="816.0" y="481" fill="#bad1e3" font-size="15" text-anchor="middle">12</text>
+<text x="40" y="427" fill="#bad1e3" font-size="15" text-anchor="middle">-6</text>
+<text x="40" y="371" fill="#bad1e3" font-size="15" text-anchor="middle">-4</text>
+<text x="40" y="315" fill="#bad1e3" font-size="15" text-anchor="middle">-2</text>
+<text x="40" y="259" fill="#bad1e3" font-size="15" text-anchor="middle">0</text>
+<text x="40" y="203" fill="#bad1e3" font-size="15" text-anchor="middle">2</text>
+<text x="40" y="147" fill="#bad1e3" font-size="15" text-anchor="middle">4</text>
+<text x="40" y="91" fill="#bad1e3" font-size="15" text-anchor="middle">6</text>
+<text x="480" y="506" fill="#bad1e3" font-size="15" text-anchor="middle">x (m)</text><text x="37" y="57" fill="#bad1e3" font-size="15" text-anchor="middle">y (m)</text>
+<rect fill="#70889b" x="73" y="246" width="102" height="16" rx="4"/>
+<text x="126" y="231" fill="#d6ebf5" font-size="15" text-anchor="middle">Conveyor</text>
+<text x="190" y="287" fill="#d6ebf5" font-size="15" text-anchor="middle">Pickup</text>
+<rect x="338.0" y="179.4" width="22.4" height="64.8" rx="3" fill="#ffce5d" fill-opacity=".15" stroke="#ffce5d" stroke-dasharray="4 4"/>
+<rect x="448.6" y="296.8" width="22.4" height="63.1" rx="3" fill="#ffce5d" fill-opacity=".15" stroke="#ffce5d" stroke-dasharray="4 4"/>
+<rect x="627.4" y="200.7" width="22.4" height="77.5" rx="3" fill="#ffce5d" fill-opacity=".15" stroke="#ffce5d" stroke-dasharray="4 4"/>
+<g stroke="#4dd6ff" fill="#4dd6ff">
+<polyline points="189.3,254.5 193.7,254.5 226.7,246.6 258.9,249.0 293.1,254.0 327.2,257.9 359.1,254.3 389.3,245.5 421.2,232.4 452.8,219.2 484.6,206.0 516.3,192.9 548.4,179.5 580.1,166.4 611.7,153.2 643.6,139.8 675.4,126.6 704.1,114.6 708.8,112.6" fill="none" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="189.3" cy="254.5" r="3.6"/><circle cx="193.7" cy="254.5" r="3.6"/><circle cx="226.7" cy="246.6" r="3.6"/><circle cx="258.9" cy="249.0" r="3.6"/><circle cx="293.1" cy="254.0" r="3.6"/><circle cx="327.2" cy="257.9" r="3.6"/><circle cx="359.1" cy="254.3" r="3.6"/><circle cx="389.3" cy="245.5" r="3.6"/><circle cx="421.2" cy="232.4" r="3.6"/><circle cx="452.8" cy="219.2" r="3.6"/><circle cx="484.6" cy="206.0" r="3.6"/><circle cx="516.3" cy="192.9" r="3.6"/><circle cx="548.4" cy="179.5" r="3.6"/><circle cx="580.1" cy="166.4" r="3.6"/><circle cx="611.7" cy="153.2" r="3.6"/><circle cx="643.6" cy="139.8" r="3.6"/><circle cx="675.4" cy="126.6" r="3.6"/><circle cx="704.1" cy="114.6" r="3.6"/><circle cx="708.8" cy="112.6" r="3.6"/>
+<rect x="721.6" y="84.6" height="56" width="56" rx="4" fill-opacity=".18"/>
+<circle cx="709.6" cy="112.6" r="7"/>
+<rect x="280.2" y="378.2" height="26" width="30" rx="4" fill-opacity=".12"/>
+</g>
+<text x="295.2" y="396.2" fill="#4dd6ff" font-size="14" text-anchor="middle">H1</text>
+<text x="747.6" y="73.6" fill="#4dd6ff" font-size="15" text-anchor="middle">Rack A</text>
+<g stroke="#ffb04a" fill="#ffb04a">
+<polyline points="189.3,253.6 195.0,253.7 228.3,261.7 261.5,270.6 294.5,279.5 327.9,288.6 359.1,287.9 393.4,282.7 425.5,281.3 457.7,293.0 489.7,305.4 521.9,317.7 554.2,330.1 586.3,342.4 618.5,354.8 650.8,367.1 682.7,379.4 715.0,391.7 728.0,396.6" fill="none" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="189.3" cy="253.6" r="3.6"/><circle cx="195.0" cy="253.7" r="3.6"/><circle cx="228.3" cy="261.7" r="3.6"/><circle cx="261.5" cy="270.6" r="3.6"/><circle cx="294.5" cy="279.5" r="3.6"/><circle cx="327.9" cy="288.6" r="3.6"/><circle cx="359.1" cy="287.9" r="3.6"/><circle cx="393.4" cy="282.7" r="3.6"/><circle cx="425.5" cy="281.3" r="3.6"/><circle cx="457.7" cy="293.0" r="3.6"/><circle cx="489.7" cy="305.4" r="3.6"/><circle cx="521.9" cy="317.7" r="3.6"/><circle cx="554.2" cy="330.1" r="3.6"/><circle cx="586.3" cy="342.4" r="3.6"/><circle cx="618.5" cy="354.8" r="3.6"/><circle cx="650.8" cy="367.1" r="3.6"/><circle cx="682.7" cy="379.4" r="3.6"/><circle cx="715.0" cy="391.7" r="3.6"/><circle cx="728.0" cy="396.6" r="3.6"/>
+<rect x="741.2" y="368.8" height="56" width="56" rx="4" fill-opacity=".18"/>
+<circle cx="729.2" cy="396.8" r="7"/>
+<rect x="347.4" y="91.2" height="26" width="30" rx="4" fill-opacity=".12"/>
+</g>
+<text x="362.4" y="109.2" fill="#ffb04a" font-size="14" text-anchor="middle">H2</text>
+<text x="767.2" y="357.8" fill="#ffb04a" font-size="15" text-anchor="middle">Rack B</text>
+<g stroke="#4ce9ac" fill="#4ce9ac">
+<polyline points="189.9,254.8 219.6,254.9 254.2,254.6 288.5,254.2 322.8,253.9 357.4,253.5 391.6,253.0 425.9,252.6 460.5,252.2 493.5,251.9 525.1,257.1 556.7,270.5 584.8,287.6 612.8,300.6 646.0,307.5 677.1,300.6 709.4,288.5 741.5,276.4 773.9,264.2 805.5,252.4 813.8,249.2" fill="none" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="189.9" cy="254.8" r="3.6"/><circle cx="219.6" cy="254.9" r="3.6"/><circle cx="254.2" cy="254.6" r="3.6"/><circle cx="288.5" cy="254.2" r="3.6"/><circle cx="322.8" cy="253.9" r="3.6"/><circle cx="357.4" cy="253.5" r="3.6"/><circle cx="391.6" cy="253.0" r="3.6"/><circle cx="425.9" cy="252.6" r="3.6"/><circle cx="460.5" cy="252.2" r="3.6"/><circle cx="493.5" cy="251.9" r="3.6"/><circle cx="525.1" cy="257.1" r="3.6"/><circle cx="556.7" cy="270.5" r="3.6"/><circle cx="584.8" cy="287.6" r="3.6"/><circle cx="612.8" cy="300.6" r="3.6"/><circle cx="646.0" cy="307.5" r="3.6"/><circle cx="677.1" cy="300.6" r="3.6"/><circle cx="709.4" cy="288.5" r="3.6"/><circle cx="741.5" cy="276.4" r="3.6"/><circle cx="773.9" cy="264.2" r="3.6"/><circle cx="805.5" cy="252.4" r="3.6"/><circle cx="813.8" cy="249.2" r="3.6"/>
+<rect x="826.6" y="220.4" height="56" width="56" rx="4" fill-opacity=".18"/>
+<circle cx="814.6" cy="248.4" r="7"/>
+<rect x="515.4" y="395" height="26" width="30" rx="4" fill-opacity=".12"/>
+</g>
+<text x="530.4" y="413" fill="#4ce9ac" font-size="14" text-anchor="middle">H3</text>
+<text x="808.6" y="209.4" fill="#4ce9ac" font-size="15" text-anchor="middle">Rack C</text>
+<circle cx="188.8" cy="254" r="8" fill="#fff"/></svg>

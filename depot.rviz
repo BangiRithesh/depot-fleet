@@ -1,0 +1,140 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Background Color: 17; 26; 40
+    Fixed Frame: depot
+    Frame Rate: 20
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Metres
+      Enabled: true
+      Alpha: 0.4
+      Cell Size: 1
+      Plane Cell Count: 34
+      Color: 80; 103; 125
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Vehicles and docks
+      Enabled: true
+      Topic: {Value: /fleet/markers}
+    - Class: rviz_default_plugins/PointCloud2
+      Name: AMR 1 | SLAM
+      Enabled: true
+      Topic: {Value: /amr1/occupied}
+      Style: Squares
+      Size (m): 0.095
+      Color Transformer: FlatColor
+      Color: 170; 193; 216
+      Alpha: 0.85
+    - Class: rviz_default_plugins/LaserScan
+      Name: AMR 1 | Laser
+      Enabled: true
+      Topic: {Value: /amr1/scan, Reliability Policy: Best Effort}
+      Color Transformer: FlatColor
+      Color: 03; 185; 255
+      Style: Points
+      Size (Pixels): 2
+      Decay Time: 0
+    - Class: rviz_default_plugins/Path
+      Name: AMR 1 | Plan
+      Enabled: true
+      Topic: {Value: /amr1/plan}
+      Color: 03; 185; 255
+      Line Style: Billboards
+      Line Width: 0.085
+      Alpha: 1
+    - Class: rviz_default_plugins/Path
+      Name: AMR 1 | Trail
+      Enabled: true
+      Topic: {Value: /amr1/trail}
+      Color: 03; 185; 255
+      Line Style: Billboards
+      Line Width: 0.046
+      Alpha: 0.47
+    - Class: rviz_default_plugins/PointCloud2
+      Name: AMR 2 | SLAM
+      Enabled: false
+      Topic: {Value: /amr2/occupied}
+      Style: Squares
+      Size (m): 0.095
+      Color Transformer: FlatColor
+      Color: 170; 193; 216
+      Alpha: 0.85
+    - Class: rviz_default_plugins/LaserScan
+      Name: AMR 2 | Laser
+      Enabled: true
+      Topic: {Value: /amr2/scan, Reliability Policy: Best Effort}
+      Color Transformer: FlatColor
+      Color: 255; 134; 30
+      Style: Points
+      Size (Pixels): 2
+      Decay Time: 0
+    - Class: rviz_default_plugins/Path
+      Name: AMR 2 | Plan
+      Enabled: true
+      Topic: {Value: /amr2/plan}
+      Color: 255; 134; 30
+      Line Style: Billboards
+      Line Width: 0.085
+      Alpha: 1
+    - Class: rviz_default_plugins/Path
+      Name: AMR 2 | Trail
+      Enabled: true
+      Topic: {Value: /amr2/trail}
+      Color: 255; 134; 30
+      Line Style: Billboards
+      Line Width: 0.046
+      Alpha: 0.47
+    - Class: rviz_default_plugins/PointCloud2
+      Name: AMR 3 | SLAM
+      Enabled: false
+      Topic: {Value: /amr3/occupied}
+      Style: Squares
+      Size (m): 0.095
+      Color Transformer: FlatColor
+      Color: 170; 193; 216
+      Alpha: 0.85
+    - Class: rviz_default_plugins/LaserScan
+      Name: AMR 3 | Laser
+      Enabled: true
+      Topic: {Value: /amr3/scan, Reliability Policy: Best Effort}
+      Color Transformer: FlatColor
+      Color: 45; 226; 120
+      Style: Points
+      Size (Pixels): 2
+      Decay Time: 0
+    - Class: rviz_default_plugins/Path
+      Name: AMR 3 | Plan
+      Enabled: true
+      Topic: {Value: /amr3/plan}
+      Color: 45; 226; 120
+      Line Style: Billboards
+      Line Width: 0.085
+      Alpha: 1
+    - Class: rviz_default_plugins/Path
+      Name: AMR 3 | Trail
+      Enabled: true
+      Topic: {Value: /amr3/trail}
+      Color: 45; 226; 120
+      Line Style: Billboards
+      Line Width: 0.046
+      Alpha: 0.47
+  Enabled: true
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Measure
+    - Class: rviz_default_plugins/PublishPoint
+      Topic: {Value: /clicked_point}
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Target Frame: depot
+      Scale: 24
+      X: 0
+      Y: 0
+Window Geometry:
+  Width: 1360
+  Height: 780
